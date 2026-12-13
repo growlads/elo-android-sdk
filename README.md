@@ -1,6 +1,6 @@
 # Elo Android SDK
 
-> Maven coordinates: `ad.elo:elo-ads-android:0.9.0`. See [Installation](#installation).
+> Maven coordinates: `ad.elo:elo-ads-android:0.10.0`. See [Installation](#installation).
 
 Contextual ads for Android chat apps, rendered with Jetpack Compose. Distributed through Maven Central.
 
@@ -20,7 +20,7 @@ Add to your app module's `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation("ad.elo:elo-ads-android:0.9.0")
+    implementation("ad.elo:elo-ads-android:0.10.0")
 }
 ```
 
