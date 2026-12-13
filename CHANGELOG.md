@@ -2,6 +2,22 @@
 
 ## Unreleased
 
+## 0.9.0 — 2026-12-13
+
+- **Send the chat ID and the placement type.** `Elo.loadAd`, `Elo.preloadAd`
+  and the request-owning `EloAdView(messages = ...)` take an optional
+  `chatId`, your ID for the conversation the ad shows in, and
+  `placementType`, an `EloPlacementType` that says where the slot sits
+  (`InChat`, `InArticle`, `InFeed`, `Sidebar` or `Other`). They
+  go on the request as `chat_id` and `placement_type`. Both are optional and
+  change nothing when left out; a preloaded ad is served only to a load with
+  the same values.
+- **Supplier notices send `X-Requested-With`.** Each render, impression and
+  click notice the SDK fires to a demand source carries the host app's
+  package name in `X-Requested-With`, as an Android WebView does. Suppliers
+  such as AdMatic flagged Android impressions without it.
+
+
 ## 0.8.0 — 2026-11-04
 
 - **The ad's format is public.** `EloAd.format` is an `EloAdFormat` (`Strip`,
